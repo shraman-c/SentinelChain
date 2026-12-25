@@ -1,0 +1,540 @@
+{
+  "metadata": {
+    "timestamp_utc": "2026-12-25T06:09:43.058781+00:00",
+    "os": "Windows-11-10.0.26300-SP0",
+    "python": "3.13.9",
+    "go": "go version go1.26.2 windows/amd64",
+    "cpu_count": 12,
+    "binary": "C:\\Users\\Shraman Chaudhuri\\AppData\\Local\\Temp\\sc_bench_bin\\sentinelchain.exe"
+  },
+  "tamper_detection_latency": {
+    "chain_blocks": 100,
+    "polling_interval_ms": 500,
+    "trials_requested": 20,
+    "trials_detected": 20,
+    "summary": {
+      "count": 20,
+      "min_ms": 49.11,
+      "max_ms": 484.84,
+      "mean_ms": 271.38,
+      "median_ms": 285.04,
+      "p95_ms": 460.72,
+      "p99_ms": 480.02,
+      "stddev_ms": 136.76
+    },
+    "channel_contention": {
+      "ws_alerts_delivered": 20,
+      "stdout_alerts_delivered": 20,
+      "note": "cmd/main.go console printer and /ws/alerts share one un-broadcasted tamperChan, splitting alerts between consumers."
+    },
+    "trials": [
+      {
+        "trial": 1,
+        "block_id": 2,
+        "detected": true,
+        "alteration_ns": 1798178985988326600,
+        "detection_ns": 1798178986331114700,
+        "latency_ms": 342.79,
+        "ws_alerts_this_trial": 1,
+        "stdout_alerts_this_trial": 1
+      },
+      {
+        "trial": 2,
+        "block_id": 6,
+        "detected": true,
+        "alteration_ns": 1798178986974010300,
+        "detection_ns": 1798178987330837000,
+        "latency_ms": 356.83,
+        "ws_alerts_this_trial": 1,
+        "stdout_alerts_this_trial": 1
+      },
+      {
+        "trial": 3,
+        "block_id": 10,
+        "detected": true,
+        "alteration_ns": 1798178988098460600,
+        "detection_ns": 1798178988331128000,
+        "latency_ms": 232.67,
+        "ws_alerts_this_trial": 1,
+        "stdout_alerts_this_trial": 1
+      },
+      {
+        "trial": 4,
+        "block_id": 14,
+        "detected": true,
+        "alteration_ns": 1798178989100682300,
+        "detection_ns": 1798178989330988700,
+        "latency_ms": 230.31,
+        "ws_alerts_this_trial": 1,
+        "stdout_alerts_this_trial": 1
+      },
+      {
+        "trial": 5,
+        "block_id": 18,
+        "detected": true,
+        "alteration_ns": 1798178990371903800,
+        "detection_ns": 1798178990831353100,
+        "latency_ms": 459.45,
+        "ws_alerts_this_trial": 1,
+        "stdout_alerts_this_trial": 1
+      },
+      {
+        "trial": 6,
+        "block_id": 22,
+        "detected": true,
+        "alteration_ns": 1798178991782759900,
+        "detection_ns": 1798178991831872700,
+        "latency_ms": 49.11,
+        "ws_alerts_this_trial": 1,
+        "stdout_alerts_this_trial": 1
+      },
+      {
+        "trial": 7,
+        "block_id": 26,
+        "detected": true,
+        "alteration_ns": 1798178992889311500,
+        "detection_ns": 1798178993331799900,
+        "latency_ms": 442.49,
+        "ws_alerts_this_trial": 1,
+        "stdout_alerts_this_trial": 1
+      },
+      {
+        "trial": 8,
+        "block_id": 30,
+        "detected": true,
+        "alteration_ns": 1798178994007644200,
+        "detection_ns": 1798178994331367300,
+        "latency_ms": 323.72,
+        "ws_alerts_this_trial": 1,
+        "stdout_alerts_this_trial": 1
+      },
+      {
+        "trial": 9,
+        "block_id": 34,
+        "detected": true,
+        "alteration_ns": 1798178995157196900,
+        "detection_ns": 1798178995331572900,
+        "latency_ms": 174.38,
+        "ws_alerts_this_trial": 1,
+        "stdout_alerts_this_trial": 1
+      },
+      {
+        "trial": 10,
+        "block_id": 38,
+        "detected": true,
+        "alteration_ns": 1798178995959072600,
+        "detection_ns": 1798178996331575500,
+        "latency_ms": 372.5,
+        "ws_alerts_this_trial": 1,
+        "stdout_alerts_this_trial": 1
+      },
+      {
+        "trial": 11,
+        "block_id": 42,
+        "detected": true,
+        "alteration_ns": 1798178997050949100,
+        "detection_ns": 1798178997331547500,
+        "latency_ms": 280.6,
+        "ws_alerts_this_trial": 1,
+        "stdout_alerts_this_trial": 1
+      },
+      {
+        "trial": 12,
+        "block_id": 46,
+        "detected": true,
+        "alteration_ns": 1798178998218555500,
+        "detection_ns": 1798178998331791000,
+        "latency_ms": 113.24,
+        "ws_alerts_this_trial": 1,
+        "stdout_alerts_this_trial": 1
+      },
+      {
+        "trial": 13,
+        "block_id": 50,
+        "detected": true,
+        "alteration_ns": 1798178998958071700,
+        "detection_ns": 1798178999331974000,
+        "latency_ms": 373.9,
+        "ws_alerts_this_trial": 1,
+        "stdout_alerts_this_trial": 1
+      },
+      {
+        "trial": 14,
+        "block_id": 54,
+        "detected": true,
+        "alteration_ns": 1798179000042367400,
+        "detection_ns": 1798179000331850100,
+        "latency_ms": 289.48,
+        "ws_alerts_this_trial": 1,
+        "stdout_alerts_this_trial": 1
+      },
+      {
+        "trial": 15,
+        "block_id": 58,
+        "detected": true,
+        "alteration_ns": 1798179001267710600,
+        "detection_ns": 1798179001331169300,
+        "latency_ms": 63.46,
+        "ws_alerts_this_trial": 1,
+        "stdout_alerts_this_trial": 1
+      },
+      {
+        "trial": 16,
+        "block_id": 62,
+        "detected": true,
+        "alteration_ns": 1798179002216606800,
+        "detection_ns": 1798179002331351100,
+        "latency_ms": 114.74,
+        "ws_alerts_this_trial": 1,
+        "stdout_alerts_this_trial": 1
+      },
+      {
+        "trial": 17,
+        "block_id": 66,
+        "detected": true,
+        "alteration_ns": 1798179003052020500,
+        "detection_ns": 1798179003330867600,
+        "latency_ms": 278.85,
+        "ws_alerts_this_trial": 1,
+        "stdout_alerts_this_trial": 1
+      },
+      {
+        "trial": 18,
+        "block_id": 70,
+        "detected": true,
+        "alteration_ns": 1798179004266425200,
+        "detection_ns": 1798179004331756200,
+        "latency_ms": 65.33,
+        "ws_alerts_this_trial": 1,
+        "stdout_alerts_this_trial": 1
+      },
+      {
+        "trial": 19,
+        "block_id": 74,
+        "detected": true,
+        "alteration_ns": 1798179005346188700,
+        "detection_ns": 1798179005831027900,
+        "latency_ms": 484.84,
+        "ws_alerts_this_trial": 1,
+        "stdout_alerts_this_trial": 1
+      },
+      {
+        "trial": 20,
+        "block_id": 78,
+        "detected": true,
+        "alteration_ns": 1798179006452551200,
+        "detection_ns": 1798179006831501900,
+        "latency_ms": 378.95,
+        "ws_alerts_this_trial": 1,
+        "stdout_alerts_this_trial": 1
+      }
+    ]
+  },
+  "tamper_coverage": [
+    {
+      "vector": "message_and_event_mutation",
+      "chain_size": 10,
+      "detected": true,
+      "expected_detected": true,
+      "reported_block_ids": [
+        5,
+        6
+      ],
+      "latency_ms": 157.45
+    },
+    {
+      "vector": "timestamp_mutation",
+      "chain_size": 10,
+      "detected": true,
+      "expected_detected": true,
+      "reported_block_ids": [
+        5,
+        6
+      ],
+      "latency_ms": 288.99
+    },
+    {
+      "vector": "prev_hash_mutation",
+      "chain_size": 10,
+      "detected": true,
+      "expected_detected": true,
+      "reported_block_ids": [
+        5,
+        6
+      ],
+      "latency_ms": 300.55
+    },
+    {
+      "vector": "stored_hash_mutation",
+      "chain_size": 10,
+      "detected": true,
+      "expected_detected": true,
+      "reported_block_ids": [
+        5
+      ],
+      "latency_ms": 313.32
+    },
+    {
+      "vector": "genesis_block_mutation_multi",
+      "chain_size": 10,
+      "detected": true,
+      "expected_detected": true,
+      "reported_block_ids": [
+        2
+      ],
+      "latency_ms": 252.53
+    },
+    {
+      "vector": "middle_block_deletion",
+      "chain_size": 10,
+      "detected": true,
+      "expected_detected": true,
+      "reported_block_ids": [
+        6
+      ],
+      "latency_ms": 323.88
+    },
+    {
+      "vector": "tail_block_deletion",
+      "chain_size": 10,
+      "detected": false,
+      "expected_detected": false,
+      "reported_block_ids": [],
+      "latency_ms": null
+    },
+    {
+      "vector": "genesis_mutation_single_block",
+      "chain_size": 1,
+      "detected": false,
+      "expected_detected": false,
+      "reported_block_ids": [],
+      "latency_ms": null
+    }
+  ],
+  "throughput_concurrency": {
+    "seq_1w_200": {
+      "workers": 1,
+      "total_requests": 200,
+      "succeeded": 200,
+      "errors": 0,
+      "error_samples": [],
+      "duration_s": 2.336,
+      "throughput_rps": 85.61,
+      "latency": {
+        "count": 200,
+        "min_ms": 3.96,
+        "max_ms": 31.11,
+        "mean_ms": 11.55,
+        "median_ms": 5.13,
+        "p95_ms": 29.91,
+        "p99_ms": 30.95,
+        "stddev_ms": 8.99
+      },
+      "chain_integrity_after": {
+        "total_blocks": 201,
+        "valid": true,
+        "prev_hash_mismatches": [],
+        "self_hash_mismatches": []
+      }
+    },
+    "conc_2w_200": {
+      "workers": 2,
+      "total_requests": 200,
+      "succeeded": 126,
+      "errors": 74,
+      "error_samples": [
+        "HTTP 500: Failed to insert block: failed to insert block: database is locked (5) (SQLITE_BUSY)\n",
+        "HTTP 500: Failed to insert block: failed to insert block: database is locked (5) (SQLITE_BUSY)\n",
+        "HTTP 500: Failed to insert block: failed to insert block: database is locked (5) (SQLITE_BUSY)\n"
+      ],
+      "duration_s": 0.896,
+      "throughput_rps": 140.55,
+      "latency": {
+        "count": 126,
+        "min_ms": 4.07,
+        "max_ms": 45.77,
+        "mean_ms": 10.1,
+        "median_ms": 5.6,
+        "p95_ms": 26.77,
+        "p99_ms": 30.4,
+        "stddev_ms": 8.54
+      },
+      "chain_integrity_after": {
+        "total_blocks": 127,
+        "valid": true,
+        "prev_hash_mismatches": [],
+        "self_hash_mismatches": []
+      }
+    },
+    "conc_4w_200": {
+      "workers": 4,
+      "total_requests": 200,
+      "succeeded": 34,
+      "errors": 166,
+      "error_samples": [
+        "HTTP 500: Failed to insert block: failed to insert block: database is locked (5) (SQLITE_BUSY)\n",
+        "HTTP 500: Failed to insert block: failed to insert block: database is locked (5) (SQLITE_BUSY)\n",
+        "HTTP 500: Failed to insert block: failed to insert block: database is locked (5) (SQLITE_BUSY)\n"
+      ],
+      "duration_s": 0.374,
+      "throughput_rps": 90.81,
+      "latency": {
+        "count": 34,
+        "min_ms": 4.15,
+        "max_ms": 32.38,
+        "mean_ms": 9.11,
+        "median_ms": 6.2,
+        "p95_ms": 29.33,
+        "p99_ms": 31.99,
+        "stddev_ms": 8.02
+      },
+      "chain_integrity_after": {
+        "total_blocks": 35,
+        "valid": true,
+        "prev_hash_mismatches": [],
+        "self_hash_mismatches": []
+      }
+    },
+    "conc_8w_200": {
+      "workers": 8,
+      "total_requests": 200,
+      "succeeded": 3,
+      "errors": 197,
+      "error_samples": [
+        "HTTP 500: Failed to insert block: failed to insert block: database is locked (5) (SQLITE_BUSY)\n",
+        "HTTP 500: Failed to insert block: failed to insert block: database is locked (5) (SQLITE_BUSY)\n",
+        "HTTP 500: Failed to insert block: failed to insert block: database is locked (5) (SQLITE_BUSY)\n"
+      ],
+      "duration_s": 0.251,
+      "throughput_rps": 11.93,
+      "latency": {
+        "count": 3,
+        "min_ms": 9.38,
+        "max_ms": 13.98,
+        "mean_ms": 11.35,
+        "median_ms": 10.67,
+        "p95_ms": 13.65,
+        "p99_ms": 13.91,
+        "stddev_ms": 2.37
+      },
+      "chain_integrity_after": {
+        "total_blocks": 4,
+        "valid": true,
+        "prev_hash_mismatches": [],
+        "self_hash_mismatches": []
+      }
+    }
+  },
+  "scaling_and_storage": [
+    {
+      "blocks": 100,
+      "db_size_bytes": 65536,
+      "db_bytes_per_block": 655.4,
+      "api_logs_payload_bytes": 42748,
+      "api_logs_mean_ms": 11.3,
+      "api_logs_min_ms": 1.85,
+      "api_logs_max_ms": 20.17,
+      "sample_tamper_detection_ms": 154.81
+    },
+    {
+      "blocks": 500,
+      "db_size_bytes": 249856,
+      "db_bytes_per_block": 499.7,
+      "api_logs_payload_bytes": 214879,
+      "api_logs_mean_ms": 14.7,
+      "api_logs_min_ms": 4.45,
+      "api_logs_max_ms": 22.06,
+      "sample_tamper_detection_ms": 166.61
+    },
+    {
+      "blocks": 1000,
+      "db_size_bytes": 471040,
+      "db_bytes_per_block": 471.0,
+      "api_logs_payload_bytes": 430049,
+      "api_logs_mean_ms": 8.31,
+      "api_logs_min_ms": 5.25,
+      "api_logs_max_ms": 17.68,
+      "sample_tamper_detection_ms": 199.87
+    },
+    {
+      "blocks": 2500,
+      "db_size_bytes": 1155072,
+      "db_bytes_per_block": 462.0,
+      "api_logs_payload_bytes": 1078549,
+      "api_logs_mean_ms": 15.46,
+      "api_logs_min_ms": 10.6,
+      "api_logs_max_ms": 29.68,
+      "sample_tamper_detection_ms": 206.12
+    },
+    {
+      "blocks": 5000,
+      "db_size_bytes": 2301952,
+      "db_bytes_per_block": 460.4,
+      "api_logs_payload_bytes": 2159380,
+      "api_logs_mean_ms": 37.75,
+      "api_logs_min_ms": 32.26,
+      "api_logs_max_ms": 42.98,
+      "sample_tamper_detection_ms": 54.1
+    }
+  ],
+  "replication": {
+    "leader_health": {
+      "peer_count": 1,
+      "read_only": false,
+      "status": "ok"
+    },
+    "replica_health": {
+      "peer_count": 0,
+      "read_only": true,
+      "status": "ok"
+    },
+    "peer_status": {
+      "configured_peers": 1,
+      "connected_peers": 1,
+      "peers": [
+        {
+          "peer": "http://127.0.0.1:59167",
+          "reachable": true,
+          "status_code": 200,
+          "latency_ms": 1
+        }
+      ],
+      "read_only": false
+    },
+    "bootstrap_block_count": 10,
+    "bootstrap_hashes_match": true,
+    "read_only_reject_status": 403,
+    "live_replicated_blocks": 20,
+    "total_blocks_post": 30,
+    "live_hashes_match": true,
+    "leader_write_with_replication_latency": {
+      "count": 20,
+      "min_ms": 8.92,
+      "max_ms": 42.48,
+      "mean_ms": 17.2,
+      "median_ms": 9.9,
+      "p95_ms": 32.63,
+      "p99_ms": 40.51,
+      "stddev_ms": 10.83
+    },
+    "idempotent_replay_status": 200,
+    "idempotent_replay_message": "Replica block already exists",
+    "bad_hash_reject_status": 400,
+    "diverged_prev_hash_reject_status": 400,
+    "replica_chain_valid": true
+  },
+  "tcp_smoke_test": {
+    "response": {
+      "success": true,
+      "hash": "b269d09cdf9ea4944bbad61814fe2b62c568863a7765dedcf114182bb4d66784",
+      "message": "Log submitted successfully"
+    },
+    "latency_ms": 5.25,
+    "chain_integrity": {
+      "total_blocks": 2,
+      "valid": true,
+      "prev_hash_mismatches": [],
+      "self_hash_mismatches": []
+    }
+  }
+}

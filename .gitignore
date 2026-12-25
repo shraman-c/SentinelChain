@@ -1,14 +1,18 @@
 # Go build outputs
 /bin/
+/main
 *.exe
+*.test
+*.out
 
-# Local database
+# Local database & SQLite sidecar files
 /blockchain.db
+*.db-wal
+*.db-shm
+*.db-journal
 
 # Downloaded Go toolchain archives
-/go1.26.0.linux-amd64.tar.gz
-/go1.26.0.linux-amd64.tar.gz.1
-/go1.26.0.linux-amd64.tar.gz.2
+/go1.26.0.linux-amd64.tar.gz*
 
 # Dependencies
 /node_modules/
@@ -16,8 +20,17 @@
 
 # Build outputs
 /dist/
-/src/ 
+/src/
 /build/
+
+# Python cache & Colab plot archives
+__pycache__/
+*.py[cod]
+/sentinelchain_plots/
+/sentinelchain_plots.zip
+
+# Logs
+*.log
 
 # Environment variables
 .env
