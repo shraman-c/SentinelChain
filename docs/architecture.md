@@ -4,25 +4,7 @@
 
 ## System Diagram
 
-```text
-┌───────────────────────────┐        HTTP POST /api/log        ┌────────────────────────────┐
-│  React Dashboard          │ ───────────────────────────────► │  SentinelChain Go Server   │
-│  (frontend/src/App.tsx)   │ ◄─────────────────────────────── │  (cmd/main.go)             │
-│  - Login Attack Simulator │     GET /api/logs (2s poll)      │  - pkg/network/server.go   │
-│  - Blockchain Ledger      │                                  │  - pkg/storage/*           │
-└───────────────────────────┘                                  └────────────┬───────────────┘
-                                                                            │
-        ┌────────────────────────────────┬──────────────────────────────────┴───────────────┐
-        ▼                                ▼                                                  ▼
-┌───────────────────┐          ┌────────────────────────┐                        ┌──────────────────────┐
-│ SQLite Ledger     │          │ Integrity Watcher      │                        │ Peer Replica(s)      │
-│ (blockchain.db)   │ ◄─────── │ (500 ms poll ticker)   │                        │ (--read-only)        │
-│                   │  reads   │ -> stderr log          │   POST /api/replica/log│ <- --bootstrap-from  │
-│ Direct SQL tamper │          │ -> tamperChan          │ ─────────────────────► │ <- live block push   │
-│ (tamper_simulator)│          │    ├─ stdout printer   │                        └──────────────────────┘
-└───────────────────┘          │    └─ WS /ws/alerts    │
-                               └────────────────────────┘
-```
+![SentinelChain Architecture](architecture-diagram.svg)
 
 > `proto/schema.proto` defines gRPC services from the original design, but the runtime server implements **HTTP/JSON**, **WebSocket**, and **raw TCP JSON** (`--server grpc` falls through to `Unknown server type`).
 

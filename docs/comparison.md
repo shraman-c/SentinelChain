@@ -8,11 +8,11 @@
 
 ## Integrity Verification / Block Interval (Log Scale)
 
-![Integrity Verification Interval Comparison](../benchmarks/charts/industry_detection_latency.svg)
+![Integrity Verification Interval Comparison](../benchmarks/charts/industry_detection_latency.png)
 
 ## Write Throughput (Log Scale)
 
-![Write Throughput Comparison](../benchmarks/charts/industry_throughput.svg)
+![Write Throughput Comparison](../benchmarks/charts/industry_throughput.png)
 
 ---
 

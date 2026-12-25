@@ -27,7 +27,7 @@ Measured by [`benchmarks/benchmark.py`](../benchmarks/benchmark.py) against a fr
 
 20 randomized direct SQLite `UPDATE` mutations (`message` + `event_type`) on a 100-block chain.
 
-![Tamper Detection Latency](../benchmarks/charts/tamper_latency.svg)
+![Tamper Detection Latency](../benchmarks/charts/tamper_latency.png)
 
 | Metric | Min | Mean | Median | p95 | p99 | Max | Std Dev |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -39,7 +39,7 @@ Measured by [`benchmarks/benchmark.py`](../benchmarks/benchmark.py) against a fr
 
 200 fresh `POST /api/log` requests per run across 1, 2, 4, and 8 workers.
 
-![HTTP Ingestion Throughput and Concurrency](../benchmarks/charts/throughput_concurrency.svg)
+![HTTP Ingestion Throughput and Concurrency](../benchmarks/charts/throughput_concurrency.png)
 
 | Workers | Succeeded | `SQLITE_BUSY` Errors | Error Rate | Successful req/s | Median (ms) | p95 (ms) | Chain Valid |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | :---: |
@@ -52,7 +52,7 @@ Measured by [`benchmarks/benchmark.py`](../benchmarks/benchmark.py) against a fr
 
 ## 3. Chain Scaling & Storage Footprint
 
-![Chain Scaling](../benchmarks/charts/chain_scaling.svg)
+![Chain Scaling](../benchmarks/charts/chain_scaling.png)
 
 | Blocks | SQLite Size | Bytes/Block | `GET /api/logs` Payload | `GET /api/logs` Mean | Spot Tamper Detection |
 | ---: | ---: | ---: | ---: | ---: | ---: |
