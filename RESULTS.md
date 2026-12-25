@@ -35,7 +35,7 @@
 
 Twenty direct SQLite `UPDATE` mutations (`message = message || '_TAMPERED'`, `event_type = 'ATTACK'`) were executed across a 100-block chain with randomized jitter across the 500 ms ticker window. Each block was restored after detection before the next trial.
 
-![Tamper Detection Latency](benchmarks/charts/tamper_latency.svg)
+![Tamper Detection Latency](benchmarks/charts/tamper_latency.png)
 
 ### Summary Statistics
 
@@ -108,7 +108,7 @@ Eight direct SQLite attack vectors were tested against isolated chains:
 
 Each configuration sent 200 fresh HTTP `POST /api/log` requests (no keep-alive, matching `cmd/client`) against a clean instance. After each run, every block's SHA-256 hash and `prev_hash` link were verified directly in SQLite.
 
-![HTTP Throughput and Concurrency](benchmarks/charts/throughput_concurrency.svg)
+![HTTP Throughput and Concurrency](benchmarks/charts/throughput_concurrency.png)
 
 | Concurrency | Succeeded | Errors (`SQLITE_BUSY`) | Error Rate | Duration (s) | Successful req/s | Median (ms) | Mean (ms) | p95 (ms) | Chain Valid |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | :---: |
@@ -125,7 +125,7 @@ Each configuration sent 200 fresh HTTP `POST /api/log` requests (no keep-alive, 
 
 Valid hash-chained blocks were seeded up to 5,000 rows and measured for on-disk SQLite size, `GET /api/logs` payload/latency (mean of 5 requests), and a single spot-check tamper detection latency on the middle block.
 
-![Chain Scaling](benchmarks/charts/chain_scaling.svg)
+![Chain Scaling](benchmarks/charts/chain_scaling.png)
 
 | Blocks | SQLite DB Size | Bytes / Block | `GET /api/logs` Payload | `GET /api/logs` Mean (ms) | Min–Max (ms) | Spot Tamper Detection (ms) |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -178,4 +178,4 @@ Options:
 - `--binary <path>`: use an already-built `sentinelchain` binary (otherwise uses `bin/sentinelchain[.exe]` or builds `./cmd` to a temp directory)
 - `--trials <n>`: number of tamper-detection latency trials (default: `20`)
 - `--output <path>`: output JSON path (default: `benchmarks/results.json`)
-- `--charts-dir <path>`: output directory for generated SVG charts (default: `benchmarks/charts`)
+- `--charts-dir <path>`: output directory for generated PNG charts (default: `benchmarks/charts`)
